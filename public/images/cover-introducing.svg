@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#a5b4fc" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#fff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- App window -->
+  <g transform="translate(210 105)">
+    <rect width="780" height="470" rx="22" fill="#fff"/>
+    <rect width="780" height="54" rx="22" fill="#f6f7f9"/>
+    <rect y="32" width="780" height="22" fill="#f6f7f9"/>
+    <circle cx="32" cy="27" r="7" fill="#e3e6eb"/>
+    <circle cx="56" cy="27" r="7" fill="#e3e6eb"/>
+    <circle cx="80" cy="27" r="7" fill="#e3e6eb"/>
+    <!-- stat tiles -->
+    <g fill="none" stroke="#e3e6eb" stroke-width="2">
+      <rect x="32" y="84" width="224" height="92" rx="12"/>
+      <rect x="278" y="84" width="224" height="92" rx="12"/>
+      <rect x="524" y="84" width="224" height="92" rx="12"/>
+    </g>
+    <g fill="#e3e6eb">
+      <rect x="52" y="104" width="96" height="10" rx="5"/>
+      <rect x="298" y="104" width="120" height="10" rx="5"/>
+      <rect x="544" y="104" width="84" height="10" rx="5"/>
+    </g>
+    <g fill="#0c0f16">
+      <rect x="52" y="130" width="60" height="24" rx="6"/>
+      <rect x="298" y="130" width="84" height="24" rx="6"/>
+      <rect x="544" y="130" width="72" height="24" rx="6"/>
+    </g>
+    <!-- bar chart -->
+    <rect x="32" y="200" width="440" height="238" rx="12" fill="none" stroke="#e3e6eb" stroke-width="2"/>
+    <g stroke="#e3e6eb" stroke-dasharray="6 6">
+      <path d="M56 260h392M56 320h392M56 380h392"/>
+    </g>
+    <g fill="#4f46e5" fill-opacity="0.45">
+      <path d="M60 414v-92a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v92z"/>
+      <path d="M108 414v-122a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v122z"/>
+      <path d="M156 414v-102a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v102z"/>
+      <path d="M204 414v-142a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v142z"/>
+      <path d="M252 414v-132a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v132z"/>
+      <path d="M300 414v-160a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v160z"/>
+      <path d="M348 414v-150a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v150z"/>
+    </g>
+    <path d="M396 414v-176a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v176z" fill="#4f46e5"/>
+    <!-- goals -->
+    <rect x="496" y="200" width="252" height="238" rx="12" fill="none" stroke="#e3e6eb" stroke-width="2"/>
+    <g fill="#e3e6eb">
+      <rect x="520" y="232" width="130" height="10" rx="5"/>
+      <rect x="520" y="300" width="110" height="10" rx="5"/>
+      <rect x="520" y="368" width="150" height="10" rx="5"/>
+      <rect x="520" y="256" width="204" height="10" rx="5"/>
+      <rect x="520" y="324" width="204" height="10" rx="5"/>
+      <rect x="520" y="392" width="204" height="10" rx="5"/>
+    </g>
+    <g fill="#4f46e5">
+      <rect x="520" y="256" width="147" height="10" rx="5"/>
+      <rect x="520" y="324" width="110" height="10" rx="5"/>
+      <rect x="520" y="392" width="184" height="10" rx="5"/>
+    </g>
+  </g>
+</svg>

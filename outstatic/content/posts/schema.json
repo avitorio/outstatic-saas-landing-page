@@ -1,0 +1,53 @@
+{
+  "title": "posts",
+  "type": "object",
+  "properties": {
+    "description": {
+      "title": "Description",
+      "description": "A one or two sentence summary, used on cards, in search results and in social cards.",
+      "required": false,
+      "fieldType": "Text",
+      "dataType": "string"
+    },
+    "coverImage": {
+      "title": "Cover Image",
+      "description": "1200×630 works best: it is also used as the social card image.",
+      "required": false,
+      "fieldType": "Image",
+      "dataType": "image"
+    },
+    "tags": {
+      "title": "Tags",
+      "description": "",
+      "required": false,
+      "fieldType": "Tags",
+      "dataType": "array",
+      "values": [
+        {
+          "value": "launch",
+          "label": "Launch"
+        },
+        {
+          "value": "product",
+          "label": "Product"
+        },
+        {
+          "value": "pricing",
+          "label": "Pricing"
+        },
+        {
+          "value": "company",
+          "label": "Company"
+        },
+        {
+          "value": "outstatic",
+          "label": "Outstatic"
+        },
+        {
+          "value": "guides",
+          "label": "Guides"
+        }
+      ]
+    }
+  }
+}

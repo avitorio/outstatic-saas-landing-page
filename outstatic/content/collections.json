@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Features",
+    "slug": "features",
+    "path": "outstatic/content/features",
+    "parent": null
+  },
+  {
+    "title": "Changelog",
+    "slug": "changelog",
+    "path": "outstatic/content/changelog",
+    "parent": null
+  },
+  {
+    "title": "FAQ",
+    "slug": "faq",
+    "path": "outstatic/content/faq",
+    "parent": null
+  },
+  {
+    "title": "Posts",
+    "slug": "posts",
+    "path": "outstatic/content/posts",
+    "parent": null
+  }
+]

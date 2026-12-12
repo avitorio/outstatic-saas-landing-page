@@ -1,0 +1,20 @@
+{
+  "title": "faq",
+  "type": "object",
+  "properties": {
+    "order": {
+      "title": "Order",
+      "description": "Position in the list, lowest first. The title is the question and the body is the answer.",
+      "required": true,
+      "fieldType": "Number",
+      "dataType": "number"
+    },
+    "showOnPricing": {
+      "title": "Show on pricing page",
+      "description": "Also show this question in the FAQ on /pricing/. Every question appears on the home page.",
+      "required": false,
+      "fieldType": "Boolean",
+      "dataType": "boolean"
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "commit": "",
+  "generated": "Sat, 12 Dec 2026 14:16:46 GMT",
+  "metadata": [
+    {
+      "__outstatic": {
+        "commit": "e03593bfcf20c14536ba8905ce977b903e173968",
+        "hash": "1759148636",
+        "path": "outstatic/content/changelog/custom-roles-and-audit-log.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "Business workspaces can create their own roles and review every change to settings, roles and integrations.",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "slug": "custom-roles-and-audit-log",
+      "status": "published",
+      "tags": [
+        {
+          "label": "New",
+          "value": "new"
+        },
+        {
+          "label": "Improved",
+          "value": "improved"
+        }
+      ],
+      "title": "Custom roles and an audit log",
+      "version": "1.4.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "8c92e8626fa0422a2ac00140ae01f46a8a6bcd22",
+        "hash": "2166642677",
+        "path": "outstatic/content/changelog/goal-check-ins.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "Owners can now mark goals on track, at risk or off track each week, with a sentence of context.",
+      "publishedAt": "2026-10-07T14:00:00.000Z",
+      "slug": "goal-check-ins",
+      "status": "published",
+      "tags": [
+        {
+          "label": "New",
+          "value": "new"
+        },
+        {
+          "label": "Fixed",
+          "value": "fixed"
+        }
+      ],
+      "title": "Goal check-ins",
+      "version": "1.2.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "73acf970265d02dcdec8c7250c380969745b5c3f",
+        "hash": "2076428815",
+        "path": "outstatic/content/changelog/shared-dashboard-templates.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "Save any dashboard as a template and reuse it across teams.",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "slug": "shared-dashboard-templates",
+      "status": "draft",
+      "tags": [
+        {
+          "label": "New",
+          "value": "new"
+        }
+      ],
+      "title": "Shared dashboard templates",
+      "version": "1.5.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "ed9c637a0d9e2b5c741cdd62333a1d05238e7651",
+        "hash": "2667511283",
+        "path": "outstatic/content/changelog/smarter-alerts.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "Alerts now learn your team's usual review time, and quiet hours keep evenings quiet.",
+      "publishedAt": "2026-11-04T14:00:00.000Z",
+      "slug": "smarter-alerts",
+      "status": "published",
+      "tags": [
+        {
+          "label": "Improved",
+          "value": "improved"
+        },
+        {
+          "label": "Fixed",
+          "value": "fixed"
+        }
+      ],
+      "title": "Smarter alerts",
+      "version": "1.3.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "5210809a734b3e4f89e775683f24c22ec66856de",
+        "hash": "2198786967",
+        "path": "outstatic/content/changelog/version-1-0-is-here.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "Live dashboards, team goals and integrations with the tools you already use, all in the first stable release.",
+      "publishedAt": "2026-08-18T14:00:00.000Z",
+      "slug": "version-1-0-is-here",
+      "status": "published",
+      "tags": [
+        {
+          "label": "New",
+          "value": "new"
+        }
+      ],
+      "title": "Version 1.0 is here",
+      "version": "1.0.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "a7c2efc3c6a0d89897b435d1b5efc32ab321e231",
+        "hash": "2373899628",
+        "path": "outstatic/content/changelog/weekly-digests.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "changelog",
+      "description": "A Monday summary of what shipped and what's stuck, delivered by email and chat to the whole team.",
+      "publishedAt": "2026-09-15T14:00:00.000Z",
+      "slug": "weekly-digests",
+      "status": "published",
+      "tags": [
+        {
+          "label": "New",
+          "value": "new"
+        },
+        {
+          "label": "Improved",
+          "value": "improved"
+        }
+      ],
+      "title": "Weekly digests",
+      "version": "1.1.0"
+    },
+    {
+      "__outstatic": {
+        "commit": "a4b9a65054627a82c576a779148ead5592cd1620",
+        "hash": "3135613717",
+        "path": "outstatic/content/faq/can-i-cancel-at-any-time.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 7,
+      "publishedAt": "2026-08-16T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "can-i-cancel-at-any-time",
+      "status": "published",
+      "title": "Can I cancel at any time?"
+    },
+    {
+      "__outstatic": {
+        "commit": "637a6dcdbab906b679139c172ad4c497b6a57834",
+        "hash": "776229606",
+        "path": "outstatic/content/faq/can-i-change-plans-later.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 2,
+      "publishedAt": "2026-08-11T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "can-i-change-plans-later",
+      "status": "published",
+      "title": "Can I change plans later?"
+    },
+    {
+      "__outstatic": {
+        "commit": "7a4d86629f96fc85030a511dc631bf9aae795758",
+        "hash": "3184566139",
+        "path": "outstatic/content/faq/do-you-offer-discounts-for-nonprofits-and-schools.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 8,
+      "publishedAt": "2026-08-17T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "do-you-offer-discounts-for-nonprofits-and-schools",
+      "status": "published",
+      "title": "Do you offer discounts for nonprofits and schools?"
+    },
+    {
+      "__outstatic": {
+        "commit": "2e7735e011e1a555d0c1aa37cdc55f9a4694e074",
+        "hash": "686273856",
+        "path": "outstatic/content/faq/how-do-you-keep-our-data-safe.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 6,
+      "publishedAt": "2026-08-15T10:00:00.000Z",
+      "showOnPricing": false,
+      "slug": "how-do-you-keep-our-data-safe",
+      "status": "published",
+      "title": "How do you keep our data safe?"
+    },
+    {
+      "__outstatic": {
+        "commit": "754a3431908e23ea4e0ef12e6b27f3805427f388",
+        "hash": "1710585361",
+        "path": "outstatic/content/faq/how-does-the-free-trial-work.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 1,
+      "publishedAt": "2026-08-10T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "how-does-the-free-trial-work",
+      "status": "published",
+      "title": "How does the free trial work?"
+    },
+    {
+      "__outstatic": {
+        "commit": "8a558723211568b1b66ee1c7a1093064bb07f580",
+        "hash": "2930286871",
+        "path": "outstatic/content/faq/is-there-a-discount-for-paying-yearly.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 4,
+      "publishedAt": "2026-08-13T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "is-there-a-discount-for-paying-yearly",
+      "status": "published",
+      "title": "Is there a discount for paying yearly?"
+    },
+    {
+      "__outstatic": {
+        "commit": "f3470d82c181e02f76295e9cbe6669229c87e6f7",
+        "hash": "3783085986",
+        "path": "outstatic/content/faq/which-tools-does-acme-pulse-connect-to.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 5,
+      "publishedAt": "2026-08-14T10:00:00.000Z",
+      "showOnPricing": false,
+      "slug": "which-tools-does-acme-pulse-connect-to",
+      "status": "published",
+      "title": "Which tools does Acme Pulse connect to?"
+    },
+    {
+      "__outstatic": {
+        "commit": "9ec9a7cb63ebfdb810676af50fc408c459eed0b9",
+        "hash": "1949904004",
+        "path": "outstatic/content/faq/who-counts-as-a-member.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "faq",
+      "order": 3,
+      "publishedAt": "2026-08-12T10:00:00.000Z",
+      "showOnPricing": true,
+      "slug": "who-counts-as-a-member",
+      "status": "published",
+      "title": "Who counts as a member?"
+    },
+    {
+      "__outstatic": {
+        "commit": "7fa3a1c0f8f9cabc980498bc7b5fd54fd1c1886c",
+        "hash": "3481328248",
+        "path": "outstatic/content/features/goals-and-check-ins.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "Set a few team goals, link the work behind them and check in on progress in under a minute.",
+      "icon": "target",
+      "order": 3,
+      "publishedAt": "2026-08-12T09:00:00.000Z",
+      "slug": "goals-and-check-ins",
+      "status": "published",
+      "title": "Goals and check-ins"
+    },
+    {
+      "__outstatic": {
+        "commit": "a74cc4d87f540db199e3f45def5df853abb01e45",
+        "hash": "3487159856",
+        "path": "outstatic/content/features/integrations.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "Connect your issue tracker, code host, calendar and chat. Acme Pulse reads only what it needs.",
+      "icon": "plug",
+      "order": 5,
+      "publishedAt": "2026-08-14T09:00:00.000Z",
+      "slug": "integrations",
+      "status": "published",
+      "title": "Integrations"
+    },
+    {
+      "__outstatic": {
+        "commit": "36266946beda06d3e94fe7cb563c9b32c4120692",
+        "hash": "4077768487",
+        "path": "outstatic/content/features/live-dashboards.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "See shipped work, cycle time and goal progress in one place, updated as your team works.",
+      "icon": "chart",
+      "order": 1,
+      "publishedAt": "2026-08-10T09:00:00.000Z",
+      "slug": "live-dashboards",
+      "status": "published",
+      "title": "Live dashboards"
+    },
+    {
+      "__outstatic": {
+        "commit": "6abfb9ad08ae1b8e6cc3cd859e95d65298e7b101",
+        "hash": "425059561",
+        "path": "outstatic/content/features/roles-and-permissions.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "Decide who sees what with workspace roles, private dashboards and single sign-on on Business.",
+      "icon": "shield",
+      "order": 6,
+      "publishedAt": "2026-08-15T09:00:00.000Z",
+      "slug": "roles-and-permissions",
+      "status": "published",
+      "title": "Roles and permissions"
+    },
+    {
+      "__outstatic": {
+        "commit": "61a77815b84cdeeb78c43d2cd5134bb8cffdb3cc",
+        "hash": "3795192659",
+        "path": "outstatic/content/features/smart-alerts.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "Get a nudge when a review waits too long or a goal drifts off track, not for every small change.",
+      "icon": "bell",
+      "order": 4,
+      "publishedAt": "2026-08-13T09:00:00.000Z",
+      "slug": "smart-alerts",
+      "status": "published",
+      "title": "Smart alerts"
+    },
+    {
+      "__outstatic": {
+        "commit": "fd9dc9d019f7ff5471ef6d70ba7728953c018d8b",
+        "hash": "3413515610",
+        "path": "outstatic/content/features/weekly-digest.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "features",
+      "description": "A short Monday summary of what shipped, what's stuck and what's next, sent to everyone.",
+      "icon": "mail",
+      "order": 2,
+      "publishedAt": "2026-08-11T09:00:00.000Z",
+      "slug": "weekly-digest",
+      "status": "published",
+      "title": "Weekly digest"
+    },
+    {
+      "__outstatic": {
+        "commit": "6cc7b9c03fb763b1d32a86e54244cd5faa8ce985",
+        "hash": "3476139543",
+        "path": "outstatic/content/posts/editing-this-site-with-outstatic.md"
+      },
+      "author": {
+        "name": "Riley Brooks",
+        "picture": "/images/avatar-riley-brooks.svg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/cover-outstatic.jpg",
+      "description": "Which Markdown files feed which part of this landing page, and how to connect the repository to the Outstatic dashboard.",
+      "publishedAt": "2026-10-20T15:00:00.000Z",
+      "slug": "editing-this-site-with-outstatic",
+      "status": "published",
+      "tags": [
+        {
+          "label": "Outstatic",
+          "value": "outstatic"
+        },
+        {
+          "label": "Guides",
+          "value": "guides"
+        }
+      ],
+      "title": "Editing this site with Outstatic"
+    },
+    {
+      "__outstatic": {
+        "commit": "0934c6924606bada432f3fe7239db60dd0488bd9",
+        "hash": "931613062",
+        "path": "outstatic/content/posts/how-we-think-about-pricing.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/cover-pricing.jpg",
+      "description": "Per-member plans, free digest readers, a real trial and no surprises: the reasoning behind our pricing page.",
+      "publishedAt": "2026-09-22T15:00:00.000Z",
+      "slug": "how-we-think-about-pricing",
+      "status": "published",
+      "tags": [
+        {
+          "label": "Pricing",
+          "value": "pricing"
+        },
+        {
+          "label": "Company",
+          "value": "company"
+        }
+      ],
+      "title": "How we think about pricing"
+    },
+    {
+      "__outstatic": {
+        "commit": "169b3a3bca96c7d5863893b8b4504a1bbadc3f77",
+        "hash": "2071392124",
+        "path": "outstatic/content/posts/introducing-acme-pulse.md"
+      },
+      "author": {
+        "name": "Jordan Avery",
+        "picture": "/images/avatar-jordan-avery.svg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/cover-introducing.jpg",
+      "description": "Why we built Acme Pulse, what's in version 1.0, and how it gives your whole team one calm view of the week.",
+      "publishedAt": "2026-08-18T15:00:00.000Z",
+      "slug": "introducing-acme-pulse",
+      "status": "published",
+      "tags": [
+        {
+          "label": "Launch",
+          "value": "launch"
+        },
+        {
+          "label": "Product",
+          "value": "product"
+        }
+      ],
+      "title": "Introducing Acme Pulse"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# next.js build output and cache
+.next/
+out/
+
+# generated types
+next-env.d.ts
+*.tsbuildinfo
+
+# environment variables
+.env*
+!.env.example
+
+# cloudflare
+.wrangler/
+
+# vercel
+.vercel
+
+# logs
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# editors
+.idea/

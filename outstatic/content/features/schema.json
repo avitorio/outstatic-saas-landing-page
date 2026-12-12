@@ -1,0 +1,77 @@
+{
+  "title": "features",
+  "type": "object",
+  "properties": {
+    "description": {
+      "title": "Description",
+      "description": "One or two sentences shown on the feature card on the home page and at the top of the feature's section on /features/.",
+      "required": true,
+      "fieldType": "Text",
+      "dataType": "string"
+    },
+    "icon": {
+      "title": "Icon",
+      "description": "The icon shown on the card. Pick one of the built-in icons (see src/components/icons.tsx).",
+      "required": true,
+      "fieldType": "Select",
+      "dataType": "string",
+      "values": [
+        {
+          "value": "chart",
+          "label": "Chart"
+        },
+        {
+          "value": "mail",
+          "label": "Mail"
+        },
+        {
+          "value": "target",
+          "label": "Target"
+        },
+        {
+          "value": "bell",
+          "label": "Bell"
+        },
+        {
+          "value": "plug",
+          "label": "Plug"
+        },
+        {
+          "value": "shield",
+          "label": "Shield"
+        },
+        {
+          "value": "zap",
+          "label": "Zap"
+        },
+        {
+          "value": "users",
+          "label": "Users"
+        },
+        {
+          "value": "layers",
+          "label": "Layers"
+        },
+        {
+          "value": "clock",
+          "label": "Clock"
+        },
+        {
+          "value": "sparkles",
+          "label": "Sparkles"
+        },
+        {
+          "value": "lock",
+          "label": "Lock"
+        }
+      ]
+    },
+    "order": {
+      "title": "Order",
+      "description": "Position on the home page and /features/, lowest first.",
+      "required": true,
+      "fieldType": "Number",
+      "dataType": "number"
+    }
+  }
+}

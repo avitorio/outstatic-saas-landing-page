@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static assets: serves the out/ folder built by `npm run build`.
+  // Deploy with `npx wrangler deploy`.
+  "name": "outstatic-saas-landing-page",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
