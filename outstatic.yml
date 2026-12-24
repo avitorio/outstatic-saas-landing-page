@@ -1,0 +1,114 @@
+# What this repository holds and how it is edited. Outstatic reads this file
+# from the root of the repository.
+
+media:
+  - { name: images, label: Images, input: public/images }
+
+# Fields that every collection has.
+components:
+  title: { type: string, required: true }
+  status:
+    type: select
+    required: true
+    default: published
+    description: The site leaves out drafts.
+    options:
+      values:
+        - { value: published, label: Published }
+        - { value: draft, label: Draft }
+  publishedAt: { type: date, label: Published at, required: true }
+  author:
+    fields:
+      - { name: name, type: string }
+      - { name: picture, type: image }
+  tags:
+    list: true
+    fields:
+      - { name: label, type: string, required: true }
+      - { name: value, type: string, required: true, description: "In lowercase with dashes, such as getting-started." }
+
+content:
+  - name: features
+    icon: star
+    type: collection
+    path: outstatic/content/features
+    view:
+      fields: [title, status, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, component: title }
+      - { name: status, component: status }
+      - { name: description, type: text, required: true, description: "One or two sentences, shown on the card and on the features page." }
+      - name: icon
+        type: select
+        required: true
+        description: From src/components/icons.tsx.
+        options:
+          values:
+            - { value: chart, label: Chart }
+            - { value: mail, label: Mail }
+            - { value: target, label: Target }
+            - { value: bell, label: Bell }
+            - { value: plug, label: Plug }
+            - { value: shield, label: Shield }
+            - { value: zap, label: Zap }
+            - { value: users, label: Users }
+            - { value: layers, label: Layers }
+            - { value: clock, label: Clock }
+            - { value: sparkles, label: Sparkles }
+            - { value: lock, label: Lock }
+      - { name: order, type: number, required: true, description: "Position on the page, lowest first." }
+      - { name: publishedAt, component: publishedAt }
+      - { name: author, component: author }
+      - { name: body, type: rich-text }
+
+  - name: changelog
+    icon: megaphone
+    type: collection
+    path: outstatic/content/changelog
+    view:
+      fields: [title, version, publishedAt]
+      default: { sort: publishedAt, order: desc }
+    fields:
+      - { name: title, component: title }
+      - { name: status, component: status }
+      - { name: version, type: string, description: "Without the leading v, such as 1.4.0." }
+      - { name: description, type: text, required: true, description: "One sentence for the list, the home page and the RSS feed." }
+      - { name: publishedAt, component: publishedAt }
+      - { name: tags, component: tags }
+      - { name: author, component: author }
+      - { name: body, type: rich-text }
+
+  - name: faq
+    label: FAQ
+    icon: message-square
+    type: collection
+    path: outstatic/content/faq
+    view:
+      fields: [title, status, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, component: title }
+      - { name: status, component: status }
+      - { name: order, type: number, required: true, description: "Position in the list, lowest first. The title is the question and the text is the answer." }
+      - { name: showOnPricing, label: Show on pricing page, type: boolean, description: "Every question is on the home page." }
+      - { name: publishedAt, component: publishedAt }
+      - { name: author, component: author }
+      - { name: body, type: rich-text }
+
+  - name: posts
+    icon: file-text
+    type: collection
+    path: outstatic/content/posts
+    view:
+      fields: [coverImage, title, status, publishedAt]
+      default: { sort: publishedAt, order: desc }
+    fields:
+      - { name: title, component: title }
+      - { name: status, component: status }
+      - { name: description, type: text, description: "One or two sentences, used on cards, in search results and in social cards." }
+      - { name: coverImage, label: Cover image, type: image, description: "1200×630 works best: it is also the social card." }
+      - { name: publishedAt, component: publishedAt }
+      - { name: tags, component: tags }
+      - { name: author, component: author }
+      - { name: body, type: rich-text }
